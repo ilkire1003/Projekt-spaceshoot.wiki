@@ -1,0 +1,1 @@
+Dette projekt hedder Projekt Spaceshooter, som er en del af vores SO6 projekt. Vi har tænkt os at lave et spil, der minder meget om Space Invaders, men hvor man kan spille det på pc'en. 
