@@ -9,5 +9,10 @@ Enemy skal selvfølgelig kunne bevæge sig, enten i en bestemt retning eller til
 ### Boss
 Boss skal stå stille så snart den kommer ind på banen. Den skal have lidt flere liv end Enemy, og skal selv skyde efter Player. Når bossen er død, slutter spillet.
 
+### Baggrund
+Baggrunden skal have et rum-tema, så det ligner at man er ude i rummet, ligesom Space Invaders. 
+
+### Skud
+Skud skal være aflange, og bevæger sig kun i 1 retning, upåvirket af andre kræfter. Der skal være collision på vores skud, så når de rammer en Enemy eller Boss, gør de skade.
 
 
