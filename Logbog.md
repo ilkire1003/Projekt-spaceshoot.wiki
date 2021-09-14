@@ -6,6 +6,8 @@ Github opstilles, og vores burndown chart laves. Der startes på Class diagram.
 ## Tirsdag den 14. september
 Github færddiggøres, og projektet startes. Task 1 for Player bliver færdiggjort. 
 
+![](![Burndown chart 1](https://user-images.githubusercontent.com/70944576/133247719-c760f392-1386-437d-8f9f-4faa4cac7d44.png))
+
 ## Onsdag den 15. september
 
 
