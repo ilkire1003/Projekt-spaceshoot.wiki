@@ -1,11 +1,10 @@
 ## Mandag den 13. september
 Projektstart:
-Github opstilles, og vores burndown chart laves
-Der startes på Class diagram
+Github opstilles, og vores burndown chart laves. Der startes på Class diagram.
 
 
 ## Tirsdag den 14. september
-
+Github færddiggøres, og projektet startes. Task 1 for Player bliver færdiggjort. 
 
 ## Onsdag den 15. september
 
