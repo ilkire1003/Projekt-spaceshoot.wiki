@@ -1,4 +1,7 @@
 ## Mandag den 13. september
+Projektstart:
+Github opstilles, og vores burndown chart laves
+Der startes på Class diagram
 
 
 ## Tirsdag den 14. september
