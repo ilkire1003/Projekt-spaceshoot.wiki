@@ -10,7 +10,7 @@ Github færddiggøres, og projektet startes. Task 1 for Player bliver færdiggjo
 
 ## Onsdag den 15. september
 Iteration 1 skal gøres færdig. Iteration 2 skal startes, og der skal laves så meget som muligt. 
-
+Iteration 2 gøres færdigt. Task 1 og 2 for skud er blevet færdiggjort. 
 
 ## Torsdag den 16. september
 
