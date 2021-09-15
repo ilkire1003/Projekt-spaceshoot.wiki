@@ -9,6 +9,7 @@ Github færddiggøres, og projektet startes. Task 1 for Player bliver færdiggjo
 ![](![Burndown chart 1](https://user-images.githubusercontent.com/70944576/133247719-c760f392-1386-437d-8f9f-4faa4cac7d44.png))
 
 ## Onsdag den 15. september
+Iteration 1 skal gøres færdig. Iteration 2 skal startes, og der skal laves så meget som muligt. 
 
 
 ## Torsdag den 16. september
