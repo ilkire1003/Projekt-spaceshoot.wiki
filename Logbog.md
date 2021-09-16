@@ -13,6 +13,8 @@ Iteration 1 skal gøres færdig. Iteration 2 skal startes, og der skal laves så
 Iteration 2 gøres færdigt. Task 1 og 2 for skud er blevet færdiggjort. 
 ![Burndown chart 1](https://user-images.githubusercontent.com/70944576/133247719-c760f392-1386-437d-8f9f-4faa4cac7d44.png)
 ## Torsdag den 16. september
+Enemy skal være færdiggjort, og partiklerne skal være på plads.
+evt. færdiggøre iteration 3.
 
 
 ## Fredag den 17. september
