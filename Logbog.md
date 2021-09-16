@@ -15,6 +15,7 @@ Iteration 2 gøres færdigt. Task 1 og 2 for skud er blevet færdiggjort.
 ## Torsdag den 16. september
 Enemy skal være færdiggjort, og partiklerne skal være på plads.
 evt. færdiggøre iteration 3.
+Array for enemy blev færdiggjort, og partiklerne blev lavet. Enemy kan nu også skyde efter player.
 
 
 ## Fredag den 17. september
