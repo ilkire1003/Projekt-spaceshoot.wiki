@@ -12,11 +12,13 @@ Github færddiggøres, og projektet startes. Task 1 for Player bliver færdiggjo
 Iteration 1 skal gøres færdig. Iteration 2 skal startes, og der skal laves så meget som muligt. 
 Iteration 2 gøres færdigt. Task 1 og 2 for skud er blevet færdiggjort. 
 ![Burndown chart 1](https://user-images.githubusercontent.com/70944576/133247719-c760f392-1386-437d-8f9f-4faa4cac7d44.png)
+Tidsplanen er blevet fulgt meget godt indtil videre.
 ## Torsdag den 16. september
 Enemy skal være færdiggjort, og partiklerne skal være på plads.
 evt. færdiggøre iteration 3.
 Array for enemy blev færdiggjort, og partiklerne blev lavet. Enemy kan nu også skyde efter player.
 ![Burndown chart](https://user-images.githubusercontent.com/70944576/133638065-b83d6068-50b4-4983-94a9-aacf7d81f8a7.png)
+Der er små mangler og der skal laves lidt ekstra, for at komme tilbage på tidsplanen. 
 
 ## Fredag den 17. september
 
