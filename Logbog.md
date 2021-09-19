@@ -18,10 +18,14 @@ Enemy skal være færdiggjort, og partiklerne skal være på plads.
 evt. færdiggøre iteration 3.
 Array for enemy blev færdiggjort, og partiklerne blev lavet. Enemy kan nu også skyde efter player.
 ![Burndown chart](https://user-images.githubusercontent.com/70944576/133638065-b83d6068-50b4-4983-94a9-aacf7d81f8a7.png)
+
 Der er små mangler og der skal laves lidt ekstra, for at komme tilbage på tidsplanen. 
 
 ## Fredag den 17. september
 Collision mellem Arraylist for enemy og playerskud gøres færdigt. Partiklerne er også blevet implementeret i systemet. Player har fået liv, og bliver nu også ramt af enemyskud. Iteration 3 er nu færdiggjort. 
+
+![Burndown chart 19 09](https://user-images.githubusercontent.com/70944576/133922467-ed625927-d77e-4b29-abae-a2a7b337a3af.png)
+
 ## Tirsdag den 21. september
 
 ## Onsdag den 22. september
