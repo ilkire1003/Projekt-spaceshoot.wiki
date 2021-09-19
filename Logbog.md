@@ -21,7 +21,7 @@ Array for enemy blev færdiggjort, og partiklerne blev lavet. Enemy kan nu også
 Der er små mangler og der skal laves lidt ekstra, for at komme tilbage på tidsplanen. 
 
 ## Fredag den 17. september
-
+Collision mellem Arraylist for enemy og playerskud gøres færdigt. Partiklerne er også blevet implementeret i systemet. Player har fået liv, og bliver nu også ramt af enemyskud. Iteration 3 er nu færdiggjort. 
 ## Tirsdag den 21. september
 
 ## Onsdag den 22. september
