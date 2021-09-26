@@ -32,8 +32,16 @@ Vi er en smule bag tidsplanen, og mangler hele iteration 4.
 Iteration 1 til 3 finpudses.
 Iteration 5 og 6 slettes da der ikke er tid til det.
 
-
+![burndown 1](https://user-images.githubusercontent.com/70944576/134804769-b5b2f1fb-8abe-4faf-bd9c-f736949e73df.PNG)
 
 ## Onsdag den 22. september
+Iteration 4 laves færdigt.
+Finpudsning af programmet.
+
+
+![BURNDWON 2](https://user-images.githubusercontent.com/70944576/134804774-0ea505bb-b491-4d6d-84dd-9415b252ac2a.PNG)
 
 ## Søndag den 26. september
+Selve koden gøres pænt og mere læsevenligt. 
+
+![brundown 3](https://user-images.githubusercontent.com/70944576/134804776-cebf51cc-5b17-41ff-88f5-c16338213fda.PNG)
