@@ -29,6 +29,10 @@ Collision mellem Arraylist for enemy og playerskud gøres færdigt. Partiklerne 
 
 Vi er en smule bag tidsplanen, og mangler hele iteration 4. 
 ## Tirsdag den 21. september
+Iteration 1 til 3 finpudses.
+Iteration 5 og 6 slettes da der ikke er tid til det.
+
+
 
 ## Onsdag den 22. september
 
